@@ -1,0 +1,26 @@
+C:\Users\STUDENT\Downloads\Ordering System\bin\Debug\Ordering System.exe.config
+C:\Users\STUDENT\Downloads\Ordering System\bin\Debug\Ordering System.exe
+C:\Users\STUDENT\Downloads\Ordering System\bin\Debug\Ordering System.pdb
+C:\Users\STUDENT\Downloads\Ordering System\bin\Debug\Ordering System.xml
+C:\Users\STUDENT\Downloads\Ordering System\obj\Debug\Ordering System.vbproj.AssemblyReference.cache
+C:\Users\STUDENT\Downloads\Ordering System\obj\Debug\Ordering System.vbproj.SuggestedBindingRedirects.cache
+C:\Users\STUDENT\Downloads\Ordering System\obj\Debug\Ordering_System.Form1.resources
+C:\Users\STUDENT\Downloads\Ordering System\obj\Debug\Ordering_System.Resources.resources
+C:\Users\STUDENT\Downloads\Ordering System\obj\Debug\Ordering System.vbproj.GenerateResource.cache
+C:\Users\STUDENT\Downloads\Ordering System\obj\Debug\Ordering System.vbproj.CoreCompileInputs.cache
+C:\Users\STUDENT\Downloads\Ordering System\obj\Debug\Ordering System.exe
+C:\Users\STUDENT\Downloads\Ordering System\obj\Debug\Ordering System.xml
+C:\Users\STUDENT\Downloads\Ordering System\obj\Debug\Ordering System.pdb
+C:\Users\STUDENT\Downloads\Ordering-System\bin\Debug\Ordering System.exe.config
+C:\Users\STUDENT\Downloads\Ordering-System\bin\Debug\Ordering System.exe
+C:\Users\STUDENT\Downloads\Ordering-System\bin\Debug\Ordering System.pdb
+C:\Users\STUDENT\Downloads\Ordering-System\bin\Debug\Ordering System.xml
+C:\Users\STUDENT\Downloads\Ordering-System\obj\Debug\Ordering System.vbproj.AssemblyReference.cache
+C:\Users\STUDENT\Downloads\Ordering-System\obj\Debug\Ordering System.vbproj.SuggestedBindingRedirects.cache
+C:\Users\STUDENT\Downloads\Ordering-System\obj\Debug\Ordering_System.Form1.resources
+C:\Users\STUDENT\Downloads\Ordering-System\obj\Debug\Ordering_System.Resources.resources
+C:\Users\STUDENT\Downloads\Ordering-System\obj\Debug\Ordering System.vbproj.GenerateResource.cache
+C:\Users\STUDENT\Downloads\Ordering-System\obj\Debug\Ordering System.vbproj.CoreCompileInputs.cache
+C:\Users\STUDENT\Downloads\Ordering-System\obj\Debug\Ordering System.exe
+C:\Users\STUDENT\Downloads\Ordering-System\obj\Debug\Ordering System.xml
+C:\Users\STUDENT\Downloads\Ordering-System\obj\Debug\Ordering System.pdb
